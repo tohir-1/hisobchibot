@@ -1,0 +1,41 @@
+{
+  "name": "hisobchibot",
+  "version": "1.0.0",
+  "description": "HisobchiBot - Professional Personal Finance Management Telegram Bot",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "node --watch src/bot.js",
+    "migrate": "node src/database/migrate.js",
+    "backup": "node src/utils/backup.js",
+    "test": "node --test tests/"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "finance",
+    "money",
+    "budget",
+    "savings",
+    "uzbekistan"
+  ],
+  "author": "HisobchiBot Team",
+  "license": "MIT",
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "better-sqlite3": "^11.7.0",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.1",
+    "bcrypt": "^5.1.1",
+    "node-cron": "^3.0.3",
+    "exceljs": "^4.4.0",
+    "pdfkit": "^0.15.2",
+    "chartjs-node-canvas": "^4.1.6",
+    "chart.js": "^3.9.1",
+    "dayjs": "^1.11.13",
+    "uuid": "^11.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
